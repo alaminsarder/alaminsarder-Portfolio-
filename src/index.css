@@ -3,6 +3,10 @@
 @theme {
   --font-sans: 'Outfit', sans-serif;
   --font-display: 'Space Grotesk', sans-serif;
+<<<<<<< HEAD
+=======
+  --font-serif: 'Fraunces', Georgia, 'Times New Roman', serif;
+>>>>>>> 9486d0ff (Redesign portfolio: full-width layout, hero animations, tech marquee, tilt cards; replace BMI Calculator with AddaLang)
 
   --color-primary-50: #eff6ff;
   --color-primary-100: #dbeafe;
@@ -20,7 +24,11 @@
 
 @layer base {
   body {
+<<<<<<< HEAD
     @apply bg-dark-900 text-white font-sans antialiased overflow-x-hidden selection:bg-primary-500/30 selection:text-white;
+=======
+    @apply bg-[#eceef1] text-white font-sans antialiased overflow-x-hidden selection:bg-rose-500/25 selection:text-[#1b2a4a];
+>>>>>>> 9486d0ff (Redesign portfolio: full-width layout, hero animations, tech marquee, tilt cards; replace BMI Calculator with AddaLang)
   }
   
   html {
@@ -50,6 +58,7 @@
   }
 }
 
+<<<<<<< HEAD
 /* Custom Scrollbar */
 ::-webkit-scrollbar {
   width: 8px;
@@ -63,4 +72,96 @@
 }
 ::-webkit-scrollbar-thumb:hover {
   background: theme('colors.primary.500');
+=======
+/* Custom Scrollbar (light theme) */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #eceef1;
+}
+::-webkit-scrollbar-thumb {
+  background: #c3c9d3;
+  border-radius: 8px;
+  border: 2px solid #eceef1;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #d9534f;
+}
+
+/* Keyboard focus that is visible but not noisy */
+:focus-visible {
+  outline: 2px solid #d9534f;
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* ---------- Motion primitives ---------- */
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+@keyframes float-y {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+@keyframes orbit {
+  to { transform: rotate(360deg); }
+}
+@keyframes shine-text {
+  to { background-position: 200% center; }
+}
+@keyframes ping-soft {
+  0% { transform: scale(1); opacity: 0.6; }
+  80%, 100% { transform: scale(2.6); opacity: 0; }
+}
+@keyframes scroll-dot {
+  0% { transform: translateY(0); opacity: 0; }
+  30% { opacity: 1; }
+  100% { transform: translateY(14px); opacity: 0; }
+}
+@keyframes drift-a {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(60px, 40px) scale(1.15); }
+}
+@keyframes drift-b {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(-70px, -30px) scale(1.1); }
+}
+
+.animate-marquee { animation: marquee 45s linear infinite; }
+.animate-float-y { animation: float-y 6s ease-in-out infinite; }
+.animate-orbit { animation: orbit 30s linear infinite; }
+.animate-orbit-rev { animation: orbit 45s linear infinite reverse; }
+.animate-shine-text { animation: shine-text 7s linear infinite; }
+.animate-ping-soft { animation: ping-soft 2s cubic-bezier(0, 0, 0.2, 1) infinite; }
+.animate-scroll-dot { animation: scroll-dot 1.8s ease-in-out infinite; }
+.animate-drift-a { animation: drift-a 18s ease-in-out infinite; }
+.animate-drift-b { animation: drift-b 22s ease-in-out infinite; }
+
+.marquee-mask {
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 10%, #000 90%, transparent);
+  mask-image: linear-gradient(to right, transparent, #000 10%, #000 90%, transparent);
+}
+.marquee:hover .animate-marquee { animation-play-state: paused; }
+
+/* Sweep of light across primary buttons */
+.btn-shine { position: relative; overflow: hidden; isolation: isolate; }
+.btn-shine::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(110deg, transparent 30%, rgba(255,255,255,0.35) 50%, transparent 70%);
+  transform: translateX(-120%);
+  transition: transform 0.7s ease;
+  z-index: -1;
+}
+.btn-shine:hover::after { transform: translateX(120%); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .animate-marquee, .animate-float-y, .animate-orbit, .animate-orbit-rev,
+  .animate-shine-text, .animate-ping-soft, .animate-scroll-dot,
+  .animate-drift-a, .animate-drift-b { animation: none !important; }
+>>>>>>> 9486d0ff (Redesign portfolio: full-width layout, hero animations, tech marquee, tilt cards; replace BMI Calculator with AddaLang)
 }

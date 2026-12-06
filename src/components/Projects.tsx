@@ -1,4 +1,8 @@
 import { motion } from 'framer-motion';
+<<<<<<< HEAD
+=======
+import { TiltCard } from './TiltCard';
+>>>>>>> 9486d0ff (Redesign portfolio: full-width layout, hero animations, tech marquee, tilt cards; replace BMI Calculator with AddaLang)
 import { FaGithub, FaExternalLinkAlt, FaAndroid } from 'react-icons/fa';
 
 const projects = [
@@ -36,6 +40,7 @@ const projects = [
     type: 'desktop',
   },
   {
+<<<<<<< HEAD
     title: 'BMI Calculator (WinAPI C++)',
     description:
       'A small project built with native Windows API and C++ to calculate Body Mass Index through a lightweight, no-frills desktop GUI.',
@@ -45,6 +50,17 @@ const projects = [
     github: 'https://github.com/alaminsarder/BMI-Calculator--WinAPI-C-',
     live: 'https://github.com/alaminsarder/BMI-Calculator--WinAPI-C-',
     type: 'desktop',
+=======
+    title: 'AddaLang',
+    description:
+      'A small programming language written with Banglish keywords like dhoro, bolo, jodi and jotokkhon, so writing code feels like adda. Comes with a CLI for .adda files and a browser playground with syntax highlighting.',
+    image:
+      'https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&q=80&w=1000',
+    tech: ['JavaScript', 'Node.js', 'Lexer & Parser', 'Interpreter', 'CLI', 'Vercel'],
+    github: 'https://github.com/alaminsarder/AddaLang',
+    live: 'https://addalang.vercel.app/',
+    type: 'web',
+>>>>>>> 9486d0ff (Redesign portfolio: full-width layout, hero animations, tech marquee, tilt cards; replace BMI Calculator with AddaLang)
   },
 ];
 
@@ -63,7 +79,11 @@ export const Projects = () => {
 
       <div className="absolute bottom-20 left-10 w-20 h-20 rounded-full border-2 border-rose-300/50 hidden md:block" />
 
+<<<<<<< HEAD
       <div className="max-w-7xl mx-auto px-6 relative z-10">
+=======
+      <div className="w-full max-w-none mx-auto px-6 lg:px-12 xl:px-16 2xl:px-24 relative z-10">
+>>>>>>> 9486d0ff (Redesign portfolio: full-width layout, hero animations, tech marquee, tilt cards; replace BMI Calculator with AddaLang)
         <motion.div
           initial={{ opacity: 0, y: 50 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -83,6 +103,7 @@ export const Projects = () => {
           </p>
         </motion.div>
 
+<<<<<<< HEAD
         <div className="grid md:grid-cols-2 gap-10">
           {projects.map((project, idx) => (
             <motion.div
@@ -94,6 +115,19 @@ export const Projects = () => {
               whileHover={{ y: -10 }}
               className="bg-[#f5f6f8] rounded-2xl overflow-hidden group border border-gray-200 hover:border-rose-300 hover:shadow-xl transition-all duration-300 flex flex-col"
             >
+=======
+        <div className="grid md:grid-cols-2 2xl:grid-cols-4 gap-10">
+          {projects.map((project, idx) => (
+            <motion.div
+              key={idx}
+              initial={{ opacity: 0, y: 40 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: '-60px' }}
+              transition={{ duration: 0.7, delay: (idx % 2) * 0.12, ease: [0.22, 1, 0.36, 1] }}
+              className="h-full"
+            >
+              <TiltCard className="bg-[#f5f6f8] rounded-2xl overflow-hidden group border border-gray-200 hover:border-rose-300 hover:shadow-2xl hover:shadow-[#1b2a4a]/10 transition-[border-color,box-shadow] duration-300 flex flex-col">
+>>>>>>> 9486d0ff (Redesign portfolio: full-width layout, hero animations, tech marquee, tilt cards; replace BMI Calculator with AddaLang)
               <div className="relative h-64 overflow-hidden">
                 <div className="absolute inset-0 bg-[#1b2a4a]/20 group-hover:bg-transparent transition-all z-10" />
 
@@ -160,6 +194,10 @@ export const Projects = () => {
                   ))}
                 </div>
               </div>
+<<<<<<< HEAD
+=======
+              </TiltCard>
+>>>>>>> 9486d0ff (Redesign portfolio: full-width layout, hero animations, tech marquee, tilt cards; replace BMI Calculator with AddaLang)
             </motion.div>
           ))}
         </div>

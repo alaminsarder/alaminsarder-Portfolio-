@@ -1,4 +1,8 @@
 import { motion } from 'framer-motion';
+<<<<<<< HEAD
+=======
+import { AnimatedCounter } from './AnimatedCounter';
+>>>>>>> 9486d0ff (Redesign portfolio: full-width layout, hero animations, tech marquee, tilt cards; replace BMI Calculator with AddaLang)
 import { FaLaptopCode, FaBrain, FaServer, FaGraduationCap, FaMobileAlt } from 'react-icons/fa';
 
 const stats = [
@@ -44,7 +48,11 @@ export const About = () => {
         </div>
       </div>
 
+<<<<<<< HEAD
       <div className="max-w-7xl mx-auto px-6 relative z-10">
+=======
+      <div className="w-full max-w-none mx-auto px-6 lg:px-12 xl:px-16 2xl:px-24 relative z-10">
+>>>>>>> 9486d0ff (Redesign portfolio: full-width layout, hero animations, tech marquee, tilt cards; replace BMI Calculator with AddaLang)
         <motion.div
           initial={{ opacity: 0, y: 50 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -76,8 +84,13 @@ export const About = () => {
               key={i}
               className="bg-[#f5f6f8] border border-gray-200 rounded-xl py-6 text-center hover:border-rose-300 hover:shadow-lg transition-all duration-300"
             >
+<<<<<<< HEAD
               <div className="font-serif text-3xl md:text-4xl text-[#1b2a4a]">
                 {stat.value}
+=======
+              <div className="font-serif font-semibold text-3xl md:text-4xl text-[#1b2a4a] tabular-nums">
+                <AnimatedCounter value={stat.value} />
+>>>>>>> 9486d0ff (Redesign portfolio: full-width layout, hero animations, tech marquee, tilt cards; replace BMI Calculator with AddaLang)
               </div>
               <div className="text-gray-500 text-sm mt-1">{stat.label}</div>
             </div>

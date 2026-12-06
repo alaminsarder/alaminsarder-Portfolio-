@@ -70,7 +70,11 @@ export const Certifications = () => {
       <div className="absolute top-0 right-1/4 w-96 h-96 bg-indigo-100/30 rounded-full blur-[150px] pointer-events-none" />
       <div className="absolute bottom-0 left-1/4 w-96 h-96 bg-rose-100/30 rounded-full blur-[150px] pointer-events-none" />
 
+<<<<<<< HEAD
       <div className="max-w-7xl mx-auto px-6 relative z-10">
+=======
+      <div className="w-full max-w-none mx-auto px-6 lg:px-12 xl:px-16 2xl:px-24 relative z-10">
+>>>>>>> 9486d0ff (Redesign portfolio: full-width layout, hero animations, tech marquee, tilt cards; replace BMI Calculator with AddaLang)
         {/* Heading */}
         <motion.div
           initial={{ opacity: 0, y: 50 }}
