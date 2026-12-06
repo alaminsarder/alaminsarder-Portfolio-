@@ -58,7 +58,7 @@ function App() {
                 transition={{ duration: 1.5, repeat: Infinity, ease: 'easeInOut' }}
                 className="z-10 w-14 h-14 rounded-2xl bg-[#1b2a4a] text-white font-serif font-semibold text-2xl flex items-center justify-center shadow-xl shadow-[#1b2a4a]/30"
               >
-                AS
+                DEV
               </motion.div>
             </div>
 

@@ -16,14 +16,14 @@ const navLinks = [
 const Logo = () => (
   <Link to="home" smooth duration={600} className="cursor-pointer group flex items-center gap-3" aria-label="Go to top">
     <motion.span
-      whileHover={{ rotate: -6, scale: 1.06 }}
-      className="relative w-10 h-10 rounded-xl bg-[#1b2a4a] text-white font-serif font-semibold text-lg flex items-center justify-center shadow-md shadow-[#1b2a4a]/25"
+      whileHover={{ rotate: -4, scale: 1.05 }}
+      className="relative h-10 px-3 rounded-xl bg-[#1b2a4a] text-white font-serif font-semibold text-lg flex items-center justify-center shadow-md shadow-[#1b2a4a]/25"
     >
-      AS
+      Dev
       <span className="absolute -top-1 -right-1 w-3 h-3 rounded-full bg-[#d9534f] border-2 border-[#eceef1]" />
     </motion.span>
-    <span className="hidden sm:block font-serif font-semibold text-[#1b2a4a] text-lg leading-none">
-      Amin Sarder
+    <span className="font-serif font-semibold text-[#1b2a4a] text-lg leading-none">
+      AL Amin
     </span>
   </Link>
 );
