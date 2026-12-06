@@ -12,13 +12,9 @@ import { Certifications } from './components/Certifications';
 import { Services } from './components/Services';
 import { Contact } from './components/Contact';
 import { Footer } from './components/Footer';
-<<<<<<< HEAD
-import { motion, AnimatePresence } from 'framer-motion';
-=======
 import { motion, AnimatePresence, MotionConfig } from 'framer-motion';
 import { TechMarquee } from './components/TechMarquee';
 import { BackToTop } from './components/BackToTop';
->>>>>>> 9486d0ff (Redesign portfolio: full-width layout, hero animations, tech marquee, tilt cards; replace BMI Calculator with AddaLang)
 
 function App() {
   const [loading, setLoading] = useState(true);
@@ -31,11 +27,7 @@ function App() {
   }, []);
 
   return (
-<<<<<<< HEAD
-    <>
-=======
     <MotionConfig reducedMotion="user">
->>>>>>> 9486d0ff (Redesign portfolio: full-width layout, hero animations, tech marquee, tilt cards; replace BMI Calculator with AddaLang)
       <AnimatePresence>
         {loading && (
           <motion.div
@@ -60,17 +52,6 @@ function App() {
                 transition={{ duration: 1.8, repeat: Infinity, ease: 'easeInOut' }}
                 className="w-20 h-20 border border-rose-300/60 rounded-full absolute"
               />
-<<<<<<< HEAD
-              {/* Logo */}
-              <motion.div
-                animate={{ scale: [1, 1.06, 1] }}
-                transition={{ duration: 1.5, repeat: Infinity, ease: 'easeInOut' }}
-                className="text-3xl font-serif font-bold flex items-center gap-0.5 z-10"
-              >
-                <span className="text-rose-500">&lt;</span>
-                <span className="text-[#1b2a4a]">Dev</span>
-                <span className="text-rose-500">/&gt;</span>
-=======
               {/* Monogram */}
               <motion.div
                 animate={{ scale: [1, 1.06, 1] }}
@@ -78,7 +59,6 @@ function App() {
                 className="z-10 w-14 h-14 rounded-2xl bg-[#1b2a4a] text-white font-serif font-semibold text-2xl flex items-center justify-center shadow-xl shadow-[#1b2a4a]/30"
               >
                 AS
->>>>>>> 9486d0ff (Redesign portfolio: full-width layout, hero animations, tech marquee, tilt cards; replace BMI Calculator with AddaLang)
               </motion.div>
             </div>
 
@@ -88,11 +68,7 @@ function App() {
               transition={{ delay: 0.4 }}
               className="mt-10 text-gray-500 font-medium tracking-[0.25em] uppercase text-xs"
             >
-<<<<<<< HEAD
-              Loading Experience...
-=======
               Loading portfolio
->>>>>>> 9486d0ff (Redesign portfolio: full-width layout, hero animations, tech marquee, tilt cards; replace BMI Calculator with AddaLang)
             </motion.p>
 
             {/* Progress bar */}
@@ -119,10 +95,7 @@ function App() {
 
           <main>
             <Hero />
-<<<<<<< HEAD
-=======
             <TechMarquee />
->>>>>>> 9486d0ff (Redesign portfolio: full-width layout, hero animations, tech marquee, tilt cards; replace BMI Calculator with AddaLang)
             <About />
             <Skills />
             <CompetitiveProgramming />
@@ -134,16 +107,10 @@ function App() {
           </main>
 
           <Footer />
-<<<<<<< HEAD
-        </motion.div>
-      )}
-    </>
-=======
           <BackToTop />
         </motion.div>
       )}
     </MotionConfig>
->>>>>>> 9486d0ff (Redesign portfolio: full-width layout, hero animations, tech marquee, tilt cards; replace BMI Calculator with AddaLang)
   );
 }
 

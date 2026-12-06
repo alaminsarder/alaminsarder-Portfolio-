@@ -56,11 +56,7 @@ export const Contact = () => {
 
       <div className="absolute bottom-10 right-10 w-24 h-24 rounded-full border-2 border-rose-300/50 hidden md:block" />
 
-<<<<<<< HEAD
-      <div className="max-w-7xl mx-auto px-6 relative z-10">
-=======
       <div className="w-full max-w-none mx-auto px-6 lg:px-12 xl:px-16 2xl:px-24 relative z-10">
->>>>>>> 9486d0ff (Redesign portfolio: full-width layout, hero animations, tech marquee, tilt cards; replace BMI Calculator with AddaLang)
         <motion.div
           initial={{ opacity: 0, y: 50 }}
           whileInView={{ opacity: 1, y: 0 }}

@@ -3,10 +3,7 @@
 @theme {
   --font-sans: 'Outfit', sans-serif;
   --font-display: 'Space Grotesk', sans-serif;
-<<<<<<< HEAD
-=======
   --font-serif: 'Fraunces', Georgia, 'Times New Roman', serif;
->>>>>>> 9486d0ff (Redesign portfolio: full-width layout, hero animations, tech marquee, tilt cards; replace BMI Calculator with AddaLang)
 
   --color-primary-50: #eff6ff;
   --color-primary-100: #dbeafe;
@@ -24,11 +21,7 @@
 
 @layer base {
   body {
-<<<<<<< HEAD
-    @apply bg-dark-900 text-white font-sans antialiased overflow-x-hidden selection:bg-primary-500/30 selection:text-white;
-=======
     @apply bg-[#eceef1] text-white font-sans antialiased overflow-x-hidden selection:bg-rose-500/25 selection:text-[#1b2a4a];
->>>>>>> 9486d0ff (Redesign portfolio: full-width layout, hero animations, tech marquee, tilt cards; replace BMI Calculator with AddaLang)
   }
   
   html {
@@ -58,21 +51,6 @@
   }
 }
 
-<<<<<<< HEAD
-/* Custom Scrollbar */
-::-webkit-scrollbar {
-  width: 8px;
-}
-::-webkit-scrollbar-track {
-  background: theme('colors.dark.900');
-}
-::-webkit-scrollbar-thumb {
-  background: theme('colors.dark.700');
-  border-radius: 4px;
-}
-::-webkit-scrollbar-thumb:hover {
-  background: theme('colors.primary.500');
-=======
 /* Custom Scrollbar (light theme) */
 ::-webkit-scrollbar {
   width: 10px;
@@ -163,5 +141,4 @@
   .animate-marquee, .animate-float-y, .animate-orbit, .animate-orbit-rev,
   .animate-shine-text, .animate-ping-soft, .animate-scroll-dot,
   .animate-drift-a, .animate-drift-b { animation: none !important; }
->>>>>>> 9486d0ff (Redesign portfolio: full-width layout, hero animations, tech marquee, tilt cards; replace BMI Calculator with AddaLang)
 }

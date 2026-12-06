@@ -80,11 +80,7 @@ export const Timeline = () => {
       {/* Center line */}
       <div className="absolute left-1/2 top-48 bottom-24 w-[2px] bg-gradient-to-b from-transparent via-gray-300 to-transparent hidden md:block" />
 
-<<<<<<< HEAD
-      <div className="max-w-7xl mx-auto px-6 relative z-10">
-=======
       <div className="w-full max-w-none mx-auto px-6 lg:px-12 xl:px-16 2xl:px-24 relative z-10">
->>>>>>> 9486d0ff (Redesign portfolio: full-width layout, hero animations, tech marquee, tilt cards; replace BMI Calculator with AddaLang)
         {/* Heading */}
         <motion.div
           initial={{ opacity: 0, y: 50 }}
