@@ -31,7 +31,7 @@ const Logo = () => (
       whileHover={{ rotate: -6, scale: 1.06 }}
       className="relative w-10 h-10 rounded-xl bg-[#1b2a4a] text-white font-serif font-semibold text-lg flex items-center justify-center shadow-md shadow-[#1b2a4a]/25"
     >
-      AS
+      AL
     </motion.span>
     <span className="hidden sm:block font-serif font-semibold text-[#1b2a4a] text-lg leading-none">
       AL Amin
